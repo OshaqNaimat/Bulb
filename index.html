@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Bulb</title>
+</head>
+<body class="main">
+    <div style="margin:70px auto;text-align: center;" >
+        <i class="bi bi-lightbulb bulb" style="font-size: 10rem;"></i>
+        <div style="width: 10px;height: 150px;background-color: black;margin: auto;"></div>
+        <button class="btn btn-outline-dark on-off">ON</button>
+        <button class="btn btn-outline-dark off">OFF</button>
+        
+    </div>
+
+    <script>
+        let button = document.querySelector('.on-off')
+        let body = document.querySelector('.main')
+         let off = document.querySelector('.off')
+        button.addEventListener('click',()=>{
+            body.style.backgroundColor = "yellow";
+        })
+        off.addEventListener('click',()=>{
+            body.style.backgroundColor = "white";
+        })
+    </script>
+</body>
+</html>
